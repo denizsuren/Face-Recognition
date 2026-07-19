@@ -77,7 +77,7 @@ Default configuration used by `api.py`:
 DB_CONFIG = {
     "dbname": "fastapi",
     "user": "postgres",
-    "password": "h12345jklj",
+    "password": "password123",
     "host": "localhost",
     "port": "5432"
 }
